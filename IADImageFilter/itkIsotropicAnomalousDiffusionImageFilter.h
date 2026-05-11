@@ -29,24 +29,24 @@ public:
   typedef SmartPointer< const Self >                                            ConstPointer;
 
   /** Method for creation through the object factory. */
-  itkNewMacro(Self)
+  itkNewMacro(Self);
 
   /** Run-time type information (and related methods). */
-  itkTypeMacro(IsotropicAnomalousDiffusionImageFilter, ImageToImageFilter)
+  itkTypeMacro(IsotropicAnomalousDiffusionImageFilter, ImageToImageFilter);
 
   typedef typename InputImageType::PixelType                 InputPixelType;
   typedef typename OutputImageType::PixelType                OutputPixelType;
 
   typedef typename Superclass::OutputImageRegionType OutputImageRegionType;
 
-  itkSetMacro(GeneralizedDiffusion, double)
-  itkSetMacro(Iterations, int)
-  itkSetMacro(TimeStep, double)
-  itkSetMacro(Q, double)
-  itkGetMacro(GeneralizedDiffusion, double)
-  itkGetMacro(Iterations, int)
-  itkGetMacro(TimeStep, double)
-  itkGetMacro(Q, double)
+  itkSetMacro(GeneralizedDiffusion, double);
+  itkSetMacro(Iterations, int);
+  itkSetMacro(TimeStep, double);
+  itkSetMacro(Q, double);
+  itkGetMacro(GeneralizedDiffusion, double);
+  itkGetMacro(Iterations, int);
+  itkGetMacro(TimeStep, double);
+  itkGetMacro(Q, double);
 
 #ifdef ITK_USE_CONCEPT_CHECKING
   // Begin concept checking
