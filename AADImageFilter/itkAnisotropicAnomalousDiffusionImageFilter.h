@@ -35,36 +35,36 @@ public:
     typedef itk::ConstNeighborhoodIterator< OutputImageType >       NeighborIteratorType;
 
     /** Method for creation through the object factory. */
-    itkNewMacro(Self)
+    itkNewMacro(Self);
 
     /** Run-time type information (and related methods). */
-    itkTypeMacro(AnisotropicAnomalousDiffusionImageFilter, ImageToImageFilter)
+    itkTypeMacro(AnisotropicAnomalousDiffusionImageFilter, ImageToImageFilter);
 
     typedef typename InputImageType::PixelType                 InputPixelType;
     typedef typename OutputImageType::PixelType                OutputPixelType;
     //  typedef typename NumericTraits< InputPixelType >::RealType InputRealType;
 
     /** Set the conductance parameter. This is used to the edge preserving strategy in anisotropic filtering.*/
-    itkSetMacro(Conductance, float)
+    itkSetMacro(Conductance, float);
 
 //    /** Set the alpha parameter. This parameter is only used for the logistic edge function.*/
 //    itkSetMacro(Alpha, float)
 
-    itkSetMacro(H, float)
+    itkSetMacro(H, float);
 
-    itkSetMacro(Iterations, unsigned int)
-    itkSetMacro(TimeStep, float)
-    itkSetMacro(GeneralizedDiffusion, float)
-    itkSetMacro(Q, float)
-    itkSetMacro(EdgeFunction, unsigned int)
-    itkGetMacro(Conductance, float)
-    itkGetMacro(Alpha, float)
-    itkGetMacro(H, float)
-    itkGetMacro(Iterations, int)
-    itkGetMacro(TimeStep, float)
-    itkGetMacro(GeneralizedDiffusion, float)
-    itkGetMacro(Q, float)
-    itkGetMacro(EdgeFunction, unsigned int)
+    itkSetMacro(Iterations, unsigned int);
+    itkSetMacro(TimeStep, float);
+    itkSetMacro(GeneralizedDiffusion, float);
+    itkSetMacro(Q, float);
+    itkSetMacro(EdgeFunction, unsigned int);
+    itkGetMacro(Conductance, float);
+    itkGetMacro(Alpha, float);
+    itkGetMacro(H, float);
+    itkGetMacro(Iterations, int);
+    itkGetMacro(TimeStep, float);
+    itkGetMacro(GeneralizedDiffusion, float);
+    itkGetMacro(Q, float);
+    itkGetMacro(EdgeFunction, unsigned int);
 
 #ifdef ITK_USE_CONCEPT_CHECKING
     // Begin concept checking

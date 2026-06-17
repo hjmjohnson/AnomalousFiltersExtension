@@ -35,23 +35,23 @@ public:
   typedef itk::ConstNeighborhoodIterator< OutputImageType >       NeighborIteratorType;
 
   /** Method for creation through the object factory. */
-  itkNewMacro(Self)
+  itkNewMacro(Self);
 
   /** Run-time type information (and related methods). */
-  itkTypeMacro(AnisotropicAnomalousDiffusionImageFilter, ImageToImageFilter)
+  itkTypeMacro(AnisotropicAnomalousDiffusionImageFilter, ImageToImageFilter);
 
   typedef typename InputImageType::PixelType                 InputPixelType;
   typedef typename OutputImageType::PixelType                OutputPixelType;
 //  typedef typename NumericTraits< InputPixelType >::RealType InputRealType;
 
-  itkSetMacro(Conductance, float)
-  itkSetMacro(Iterations, int)
-  itkSetMacro(TimeStep, float)
-  itkSetMacro(Q, float)
-  itkGetMacro(Conductance, float)
-  itkGetMacro(Iterations, int)
-  itkGetMacro(TimeStep, float)
-  itkGetMacro(Q, float)
+  itkSetMacro(Conductance, float);
+  itkSetMacro(Iterations, int);
+  itkSetMacro(TimeStep, float);
+  itkSetMacro(Q, float);
+  itkGetMacro(Conductance, float);
+  itkGetMacro(Iterations, int);
+  itkGetMacro(TimeStep, float);
+  itkGetMacro(Q, float);
 
 #ifdef ITK_USE_CONCEPT_CHECKING
   // Begin concept checking

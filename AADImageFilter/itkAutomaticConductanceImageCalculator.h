@@ -82,7 +82,7 @@ public:
     itkSetConstObjectMacro(Image, ImageType);
 
     /** . */
-    itkSetMacro(OptimizationMethod, unsigned char)
+    itkSetMacro(OptimizationMethod, unsigned char);
 
     /** Compute the conductance based on the input image. */
     void Compute();
@@ -91,7 +91,7 @@ public:
     itkGetConstMacro(Kappa, PixelType);
 
     /** Set the type of optimization function used. */
-    itkGetMacro(OptimizationMethod, unsigned char)
+    itkGetMacro(OptimizationMethod, unsigned char);
 
     /** Set the region over which the values will be computed */
     void SetRegion(const RegionType & region);
